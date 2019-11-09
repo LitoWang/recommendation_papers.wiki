@@ -8,7 +8,7 @@
 - [ ] [FiBiNET: Combining Feature Importance and Bilinear feature Interaction for Click-Through Rate Prediction](https://www.groundai.com/project/fibinet-combining-feature-importance-and-bilinear-feature-interaction-for-click-through-rate-prediction/1)
 - [ ] [CFM: Convolutional Factorization Machines for Context-Aware Recommendation](http://staff.ustc.edu.cn/~hexn/papers/ijcai19-cfm.pdf)
 - [x] [Field-aware Neural Factorization Machine for Click-Through Rate Prediction](https://arxiv.org/pdf/1902.09096.pdf?forcedefault=true)
-- [x] [Holographic Factorization Machines for Recommendation](https://www.researchgate.net/profile/Yi_Tay3/publication/330101551_Holographic_Factorization_Machines_for_Recommendation/links/5c2d6e1192851c22a3563aba/Holographic-Factorization-Machines-for-Recommendation.pdf) -> [__**note**__](https://git.code.oa.com/wechat_train/paper/wikis/note-Holographic_Factorization_Machines_for_Recommendation/)
+- [x] [Holographic Factorization Machines for Recommendation](https://www.researchgate.net/profile/Yi_Tay3/publication/330101551_Holographic_Factorization_Machines_for_Recommendation/links/5c2d6e1192851c22a3563aba/Holographic-Factorization-Machines-for-Recommendation.pdf) -> [__**note**__]()
 - [ ] [Cross and Deep network for Ad Click Predictions](https://arxiv.org/pdf/1708.05123.pdf)
 - [ ] [Deep Crossing: Web-Scale Modeling without Manually Crafted Combinatorial Features](https://www.kdd.org/kdd2016/papers/files/adf0975-shanA.pdf)
 - [ ] [xDeepFM: Combining Explicit and Implicit Feature Interactions for Recommender Systems](https://arxiv.org/pdf/1803.05170.pdf)
