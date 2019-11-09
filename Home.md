@@ -20,7 +20,7 @@
 - [ ] [Adaptive Factorization Network: Learning Adaptive-Order Feature Interactions](https://arxiv.org/pdf/1909.03276.pdf)
 - [ ] [Quaternion Collaborative Filtering for Recommendation](https://arxiv.org/pdf/1906.02594.pdf)
 - [ ] * [Fi-GNN: Modeling Feature Interactions via Graph Neural Networks for CTR Prediction](https://arxiv.org/pdf/1910.05552.pdf)
-- [ ] [Exploring Content-based Video Relevance for Video Click-Through Rate Prediction](http://delivery.acm.org/10.1145/3360000/3356053/p2602-wang.pdf?ip=203.205.141.47&id=3356053&acc=OPEN&key=39FCDE838982416F%2E39FCDE838982416F%2E4D4702B0C3E38B35%2E6D218144511F3437&__acm__=1572327876_fb130f4e4a42c8a8c09b729b2e6c0fd3)
+- [ ] [Exploring Content-based Video Relevance for Video Click-Through Rate Prediction](https://dl.acm.org/citation.cfm?id=3343031.3356053)
 
 ### 多任务
 - [ ] [Entire Space Multi-Task Model: An Effective Approach for Estimating Post-Click Conversion Rate](https://arxiv.org/pdf/1804.07931.pdf)
